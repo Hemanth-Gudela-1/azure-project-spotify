@@ -1,0 +1,9 @@
+{
+	"name": "factory-azureproject-hemanth",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "af4b491e-0062-4c83-a810-c15dcaf2dd85",
+		"tenantId": "36e917dc-1abe-43f4-b189-f92196a6b4ad"
+	}
+}
